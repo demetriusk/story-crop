@@ -202,6 +202,53 @@ exec /usr/bin/open -b local.story-crop "$@"</string>
 		<array>
 			<string>/System/Library/CoreServices/Finder.app</string>
 		</array>
+		<key>customImageFileData</key>
+		<data>
+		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
+		DgAAAABJRU5ErkJggg==
+		</data>
+		<key>customImageFileExtension</key>
+		<string>png</string>
 		<key>inputTypeIdentifier</key>
 		<string>com.apple.Automator.fileSystemObject.image</string>
 		<key>outputTypeIdentifier</key>

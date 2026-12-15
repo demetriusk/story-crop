@@ -5,8 +5,9 @@ set -euo pipefail
 cd "$(dirname "$0")"
 rm -rf dist
 app="dist/story-crop/Story Crop.app"
-mkdir -p "$app/Contents/MacOS"
+mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp Info.plist "$app/Contents/"
+cp icon/compiled/* "$app/Contents/Resources/"
 for arch in arm64 x86_64; do
   swiftc -O -target "$arch-apple-macos14.0" -file-prefix-map "$PWD=." StoryCrop.swift main.swift -o "dist/$arch"
 done

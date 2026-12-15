@@ -6,8 +6,9 @@ app="$HOME/Applications/Story Crop.app"
 service="$HOME/Library/Services/Crop for Story.workflow"
 
 rm -rf "$app" "$service"
-mkdir -p "$app/Contents/MacOS"
+mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp Info.plist "$app/Contents/"
+cp icon/compiled/* "$app/Contents/Resources/"
 swiftc -O -target "$(uname -m)-apple-macos14.0" StoryCrop.swift main.swift -o "$app/Contents/MacOS/story-crop"
 
 # A stable signature keeps folder permissions across rebuilds; "-" is ad hoc.

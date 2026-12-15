@@ -3,6 +3,8 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleExecutable</key><string>story-crop</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundleIconName</key><string>AppIcon</string>
 	<key>CFBundleIdentifier</key><string>local.story-crop</string>
 	<key>CFBundleName</key><string>Story Crop</string>
 	<key>CFBundlePackageType</key><string>APPL</string>
