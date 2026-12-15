@@ -33,7 +33,19 @@ It opens any image format macOS can read, including HEIC. Everything runs on you
 
 ## Install
 
-Requires macOS 14 or later and the Xcode Command Line Tools (`xcode-select --install`).
+Requires macOS 14 or later. Works on Apple silicon and Intel.
+
+```sh
+brew install --cask demetriusk/tap/story-crop
+```
+
+If **Crop for Story** isn't in the menu, choose **Quick Actions > Customize…** and turn it on. macOS may ask for access to folders such as Desktop or Downloads.
+
+The app isn't notarized by Apple. The Homebrew install clears the quarantine flag so it can open. If you'd rather not trust a prebuilt app, build it yourself.
+
+### Build from source
+
+Requires the Xcode Command Line Tools (`xcode-select --install`).
 
 ```sh
 git clone https://github.com/demetriusk/story-crop.git
@@ -43,9 +55,13 @@ cd story-crop
 
 This builds the app into `~/Applications` and adds the Quick Action to `~/Library/Services`.
 
-If **Crop for Story** isn't in the menu, choose **Quick Actions > Customize…** and turn it on. macOS may ask once for access to folders such as Desktop or Downloads.
-
 ## Uninstall
+
+```sh
+brew uninstall --cask story-crop
+```
+
+If you built from source:
 
 ```sh
 rm -r ~/Applications/"Story Crop.app" ~/Library/Services/"Crop for Story.workflow"
