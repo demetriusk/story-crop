@@ -2,7 +2,7 @@
 
 A Finder Quick Action for macOS that crops images for Instagram Stories and other social formats. You place the frame by hand on each image.
 
-![Story Crop window with a 9:16 frame over a photo](docs/screenshot.png)
+![Story Crop window with a 9:16 frame over a photo](docs/story-crop.png)
 
 ## Use
 
@@ -53,4 +53,4 @@ rm -r ~/Applications/"Story Crop.app" ~/Library/Services/"Crop for Story.workflo
 
 ## License
 
-[MIT](LICENSE). Screenshot photo: [Earthrise](https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg), NASA, public domain.
+[MIT](LICENSE). Screenshot photo: [The Tetons and the Snake River](https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg), Ansel Adams, public domain.
