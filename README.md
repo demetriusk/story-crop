@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/icon-dark.png">
+  <img src="docs/icon-light.png" width="128" height="128" alt="Story Crop icon">
+</picture>
+
 # Story Crop
 
 A Finder Quick Action for macOS that crops images for Instagram Stories and other social formats. You place the frame by hand on each image.
