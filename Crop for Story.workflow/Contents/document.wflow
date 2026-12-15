@@ -59,7 +59,10 @@
 				<key>ActionParameters</key>
 				<dict>
 					<key>COMMAND_STRING</key>
-					<string>/usr/bin/open -b local.story-crop "$@"</string>
+					<string>for app in "$HOME/Applications/Story Crop.app" "/Applications/Story Crop.app"; do
+  [ -d "$app" ] &amp;&amp; exec /usr/bin/open -a "$app" "$@"
+done
+exec /usr/bin/open -b local.story-crop "$@"</string>
 					<key>CheckedForUserDefaultShell</key>
 					<true/>
 					<key>inputMethod</key>
