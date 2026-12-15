@@ -1,6 +1,6 @@
 # Story Crop
 
-A Finder Quick Action for macOS that crops images to 9:16 for Instagram Stories and Reels. You place the frame by hand on each image.
+A Finder Quick Action for macOS that crops images for Instagram Stories and other social formats. You place the frame by hand on each image.
 
 ![Story Crop window with a 9:16 frame over a photo](docs/screenshot.png)
 
@@ -10,13 +10,24 @@ Select one or more images in Finder, then right-click and choose **Quick Actions
 
 | Input | Action |
 |---|---|
+| `1` to `5` | Change the aspect ratio |
 | Drag or arrow keys | Move the frame |
 | Scroll, pinch, `+` or `-` | Resize the frame |
 | Return | Save and open the next image |
 | Space | Skip this image |
 | Esc | Quit |
 
-Each crop is saved next to the original as `name-story.jpg`, 1080 × 1920, sRGB. Originals are never changed, and existing files are never overwritten. The title bar tells you when a crop is small enough to be upscaled.
+| Key | Format | Size | Saved as |
+|---|---|---|---|
+| `1` | Story, Reel or TikTok, 9:16 | 1080 × 1920 | `name-story.jpg` |
+| `2` | Post, 3:4 | 1080 × 1440 | `name-3x4.jpg` |
+| `3` | Post, 4:5 | 1080 × 1350 | `name-4x5.jpg` |
+| `4` | Square, 1:1 | 1080 × 1080 | `name-1x1.jpg` |
+| `5` | Wide, 16:9 | 1920 × 1080 | `name-16x9.jpg` |
+
+It starts on 9:16, then remembers the last ratio you used.
+
+Crops are saved next to the originals as sRGB JPEGs. Originals are never changed, and existing files are never overwritten. The title bar tells you when a crop is small enough to be upscaled.
 
 It opens any image format macOS can read, including HEIC. Everything runs on your Mac, with no network access.
 
